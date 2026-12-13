@@ -1,0 +1,5 @@
+# tree-sitter 등 C 소스를 WASI 로 빌드하기 위한 sysroot 설정.
+# WASI_SYSROOT 환경 변수로 덮어쓸 수 있다 (예: wasi-sdk 의 share/wasi-sysroot).
+[env]
+WASI_SYSROOT = { value = "/usr", force = false }
+CFLAGS_wasm32_wasip1 = { value = "--sysroot=/usr -isystem /usr/include/wasm32-wasi", force = false }

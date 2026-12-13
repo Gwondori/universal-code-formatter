@@ -1,0 +1,4 @@
+# 함수/타입은 K&R, 내부 블록(if/match/while)은 BSD 스타일을 따른다.
+# control_brace_style 은 unstable 옵션이므로 nightly rustfmt 에서만 적용된다.
+unstable_features = true
+control_brace_style = "AlwaysNextLine"

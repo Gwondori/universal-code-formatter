@@ -1,0 +1,6 @@
+/target
+node_modules/
+dist/
+out/
+*.vsix
+apps/vscode-extension/wasm/

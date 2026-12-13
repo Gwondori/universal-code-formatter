@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/wasm"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://git.gwondori.org/Gwondori/universal-code-formatter"
+
+[workspace.dependencies]
+log = { version = "0.4", features = ["std"] }
+thiserror = "2"

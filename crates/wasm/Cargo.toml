@@ -1,0 +1,16 @@
+[package]
+name = "universal-code-formatter-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+# 빌드 대상: wasm32-wasip1 (tree-sitter C 런타임이 libc 를 필요로 하므로 WASI 사용)
+# 호스트(VS Code 확장)는 node:wasi 로 로드한다.
+[lib]
+name = "universal_code_formatter_wasm"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+universal-code-formatter-core = { path = "../core" }
+log.workspace = true

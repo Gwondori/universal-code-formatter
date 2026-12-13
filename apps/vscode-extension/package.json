@@ -1,0 +1,28 @@
+{
+    "name": "universal-code-formatter",
+    "displayName": "Universal Code Formatter",
+    "description": "User-defined formatting rules for multiple languages, chained with existing formatters and linters.",
+    "version": "0.1.0",
+    "publisher": "gwondori",
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.95.0"
+    },
+    "main": "./out/extension.js",
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "contributes": {},
+    "scripts": {
+        "build": "npm run build:wasm && tsc -p .",
+        "watch": "tsc -w -p .",
+        "test": "vitest run",
+        "build:wasm": "cargo build --release -p universal-code-formatter-wasm --target wasm32-wasip1 && mkdir -p wasm && cp ../../target/wasm32-wasip1/release/universal_code_formatter_wasm.wasm wasm/"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "@types/vscode": "^1.95.0",
+        "typescript": "^5.6.0",
+        "vitest": "^3.0.0"
+    }
+}

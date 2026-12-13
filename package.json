@@ -1,0 +1,7 @@
+{
+    "name": "universal-code-formatter-workspace",
+    "private": true,
+    "workspaces": [
+        "apps/vscode-extension"
+    ]
+}

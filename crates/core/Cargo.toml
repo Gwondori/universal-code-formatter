@@ -1,0 +1,13 @@
+[package]
+name = "universal-code-formatter-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "universal_code_formatter_core"
+
+[dependencies]
+log.workspace = true
+thiserror.workspace = true
